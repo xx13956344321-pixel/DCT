@@ -1,2 +1,3 @@
 # DCT
-DCT is an ERC20 token smart contract based on the BSC chain, designed for decentralized trading and liquidity mining, with a focus on providing users with secure and efficient on-chain transaction services.”
+
+DCT 是基于 BSC 链的 ERC20 代币智能合约，面向去中心化交易与流动性挖矿，为用户提供安全、高效的链上交易服务。
